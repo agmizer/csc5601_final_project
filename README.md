@@ -90,5 +90,13 @@ Open `implementation.ipynb` and then run all cells in order. The notebook builds
 
 ## Contributions
 
+This list provides a summary of the pieces that we both worked on, points 1, 2, and 6 are not relevant to actual work being completed and therefore aren't on here.
+
 - **Autumn Mizer:**
+  - 3: did expected work on slideshow.
+  - 4: C, D, E
+  - 5: C, D, E
 - **Josh Myers:**
+  - 3: did expected work on slideshow.
+  - 4: A, B
+  - 5: A, B, E
